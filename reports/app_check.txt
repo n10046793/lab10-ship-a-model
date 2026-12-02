@@ -1,0 +1,7 @@
+stationwatch serving v0001 from registry on port 7860
+Prediction for inputs {'hour': 8, 'weekday': 1, 'temp_c': 22, 'rain_mm': 0, 'capacity': 19, 'bikes_now': 2, 'event_nearby': 1, 'minutes_since_restock': 500}:
+Chance of running empty in the next hour: 96.6% (warning threshold 0.5).
+Out-of-range input {'hour': 99, 'weekday': 1, 'temp_c': 22, 'rain_mm': 0, 'capacity': 19, 'bikes_now': 2, 'event_nearby': 1, 'minutes_since_restock': 500}:
+hour must be between 5 and 22, got 99.
+Starting with MODEL_VERSION=v9999:
+v9999 not found in registry; have ['v0001', 'v0002']
