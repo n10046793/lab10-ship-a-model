@@ -1,0 +1,10 @@
+# Random forest settings.
+seed: 7
+model: forest
+C: 1.0
+n_estimators: 200
+max_depth: 0
+threshold: 0.5
+registry_dir: registry
+tracking_dir: runs
+reports_dir: reports

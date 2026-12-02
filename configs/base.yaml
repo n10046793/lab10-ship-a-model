@@ -1,0 +1,10 @@
+# Base settings: logistic regression.
+seed: 7
+model: logreg
+C: 1.0
+n_estimators: 100
+max_depth: 0
+threshold: 0.5
+registry_dir: registry
+tracking_dir: runs
+reports_dir: reports
